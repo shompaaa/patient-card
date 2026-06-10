@@ -1,0 +1,149 @@
+
+.leftSide{
+  width:375px;
+  border-right:2px solid #666;
+  padding:10px 12px;
+}
+
+.refBy{
+  font-size:18px;
+  font-weight:bold;
+  margin-bottom:12px;
+}
+
+.section{
+  margin-bottom:18px;
+}
+
+.heading{
+  font-size:16px;
+  font-weight:bold;
+  text-decoration:underline;
+  margin-bottom:4px;
+}
+
+.row{
+  display:flex;
+  align-items:flex-start;
+  gap:5px;
+  font-size:13px;
+}
+
+.circle{
+  width:10px;
+}
+
+.known{
+  line-height:1.05;
+}
+
+.ccBox{
+  width:80px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  text-align:center;
+  font-size:12px;
+}
+
+.dentalChart{
+  width:145px;             
+  margin-left:45px;       
+  margin-top:2px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+}
+
+.quad{
+  font-size:11px;
+  line-height: 1;
+  /* white-space:pre-line; */
+  font-weight:400;
+  /* text-align:left; */
+}
+
+/* Top row */
+.quad:nth-child(1),
+.quad:nth-child(2){
+  border-bottom:1px solid #444;
+  padding-bottom:1px;
+}
+
+/* Left column */
+.quad:nth-child(1),
+.quad:nth-child(3){
+  border-right:1px solid #444;
+  padding-right:1px;
+}
+
+/* Right column */
+.quad:nth-child(2),
+.quad:nth-child(4){
+  padding-left:3px;
+}
+
+/* Bottom row */
+.quad:nth-child(3),
+.quad:nth-child(4){
+  padding-top:1px;
+}
+
+
+.reports{
+  display:flex;
+  justify-content:space-between;
+  margin-top:6px;
+  font-size:13px;
+}
+.test-name{
+    font-weight: bold;
+}
+
+.rightSide{
+  flex:1;
+  padding:15px 20px;
+  position:relative;
+}
+
+.rx{
+  font-size:58px;
+  font-weight:bold;
+  font-style:italic;
+}
+
+.medicine{
+  font-size:15px;
+  line-height:1.4;
+}
+
+.medicine li{
+  margin-bottom:18px;
+}
+
+.medicine b{
+  font-size:20px;
+}
+
+.adviceTitle,
+.followTitle{
+  font-size:20px;
+  font-weight:bold;
+  text-decoration:underline;
+  margin-top:18px;
+}
+
+.advice{
+  padding-left:20px;
+}
+
+.followDate{
+  margin-top:8px;
+  font-size:16px;
+}
+
+.toothMark{
+  position:absolute;
+  bottom:70px;
+  right:120px;
+  font-size:180px;
+  opacity:.08;
+}

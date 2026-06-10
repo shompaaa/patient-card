@@ -1,0 +1,139 @@
+.premium-wrapper {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+
+.premium-card {
+  width: 800px;
+  height: 450px;
+  border-radius: 25px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+/* FRONT */
+
+.front-premium {
+  background: linear-gradient(135deg, #071b44, #0f2b69);
+  color: white;
+}
+
+.premium-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+}
+
+.premium-top h2 {
+  margin: 0;
+  color: #d4af37;
+}
+
+.vip-badge {
+  background: #d4af37;
+  color: #071b44;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+
+.gold-line {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #d4af37, transparent);
+}
+
+.premium-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.premium-photo {
+  width: 180px;
+  height: 220px;
+  border-radius: 15px;
+  border: 3px solid #d4af37;
+  object-fit: cover;
+}
+
+.premium-info {
+  flex: 1;
+  padding-left: 40px;
+}
+
+.premium-info h3 {
+  color: #d4af37;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.premium-info p {
+  color: #c7d2fe;
+  margin-bottom: 20px;
+}
+
+.premium-info-row {
+  display: flex;
+  justify-content: space-between;
+  max-width: 300px;
+  margin-bottom: 12px;
+}
+
+
+.premium-qr {
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+}
+
+/* BACK */
+
+.back-premium {
+  background: linear-gradient(135deg, #08152f, #102859);
+  color: white;
+  padding: 50px;
+}
+
+.gold-title {
+  color: #d4af37;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.gold-benefits {
+  padding-left: 25px;
+}
+
+.gold-benefits li {
+  margin-bottom: 18px;
+  font-size: 18px;
+}
+
+.gold-contact {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid #d4af37;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.gold-contact span {
+  display: block;
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.gold-footer {
+  position: absolute;
+  bottom: 25px;
+  left: 50px;
+  color: #d4af37;
+}
