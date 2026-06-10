@@ -21,13 +21,10 @@
 .card-header {
   height: 80px;
   background: linear-gradient(135deg, #0052cc, #003366);
-
   color: white;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
-
   padding: 0 25px;
 }
 

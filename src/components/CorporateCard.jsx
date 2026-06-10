@@ -6,19 +6,22 @@ const CorporateCard = ({ patient, hospital }) => {
   return (
     <div className="card-container">
       {/* FRONT */}
-      
+
       <div className="patient-card front">
         <div className="top-header">
-          <img
-            className="hospital-logo"
-            src={hospital.logo}
-            alt="hospital_logo"
-          />
+          <div className="hospital-section">
+            <img
+              className="hospital-logo"
+              src={hospital.logo}
+              alt="hospital_logo"
+            />
 
-          <div>
-            <h2>{hospital.name}</h2>
-            <span>{hospital.tagline}</span>
+            <div>
+              <h2>{hospital.name}</h2>
+              <span>{hospital.tagline}</span>
+            </div>
           </div>
+          <div className="card-badge">PATIENT ID CARD</div>
         </div>
 
         <div className="middle-section">
